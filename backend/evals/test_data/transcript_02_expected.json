@@ -1,0 +1,41 @@
+{
+  "transcript_file": "transcript_02.txt",
+  "expected_action_items": [
+    {
+      "assignee": "Jamie",
+      "task": "Design mockups for the timezone change dialog flow",
+      "deadline": "Monday",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Quinn",
+      "task": "Write technical RFC comparing current queue vs Redis-based priority queue",
+      "deadline": "Wednesday",
+      "priority": "high"
+    },
+    {
+      "assignee": "Taylor",
+      "task": "Update design spec with notification grouping rules and testable thresholds",
+      "deadline": "Thursday",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Jamie",
+      "task": "Add accessibility fixes for notification screen reader compatibility",
+      "deadline": "none",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Quinn",
+      "task": "Add notification analytics event schema to the backend scope",
+      "deadline": "none",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Drew",
+      "task": "Set up feature flags for notification tiers using LaunchDarkly",
+      "deadline": "Tuesday",
+      "priority": "medium"
+    }
+  ]
+}

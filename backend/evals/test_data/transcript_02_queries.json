@@ -1,0 +1,22 @@
+[
+  {
+    "query": "How does the notification tiering system work?",
+    "relevant_chunk_indices": [0, 1]
+  },
+  {
+    "query": "What are the concerns about timezone handling for quiet hours?",
+    "relevant_chunk_indices": [2, 3]
+  },
+  {
+    "query": "Who is writing the technical RFC for the priority queue?",
+    "relevant_chunk_indices": [3, 4]
+  },
+  {
+    "query": "How should notifications be grouped and bundled?",
+    "relevant_chunk_indices": [5, 6]
+  },
+  {
+    "query": "What accessibility issues exist with the current notifications?",
+    "relevant_chunk_indices": [6, 7]
+  }
+]

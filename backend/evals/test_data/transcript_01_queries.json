@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Who is handling the payment gateway migration and webhook refactor?",
+    "relevant_chunk_indices": [0, 1]
+  },
+  {
+    "query": "What database indexing work needs to be done on the orders table?",
+    "relevant_chunk_indices": [2]
+  },
+  {
+    "query": "Who is building the analytics aggregation endpoints and by when?",
+    "relevant_chunk_indices": [3, 4]
+  },
+  {
+    "query": "What is the memory leak issue in the background job processor?",
+    "relevant_chunk_indices": [5, 6]
+  },
+  {
+    "query": "What's wrong with the CI pipeline and who is fixing it?",
+    "relevant_chunk_indices": [6]
+  }
+]

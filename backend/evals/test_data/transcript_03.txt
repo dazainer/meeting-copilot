@@ -1,0 +1,55 @@
+1-on-1 Meeting — Manager Check-in
+Date: March 24, 2026
+Participants: Avery (Manager), Logan (Report)
+
+Avery: Hey Logan, thanks for making time. How's everything going this week?
+
+Logan: Honestly, it's been a tough week. The deployment on Tuesday went sideways and I spent most of Wednesday firefighting. The rollback process was really painful — we didn't have a clear runbook and I was scrambling to figure out the right sequence of steps.
+
+Avery: I heard about that. First of all, you handled it well under pressure. The site was back up within an hour, which is solid. But I agree we should codify the rollback process. Can you write a rollback runbook so we're better prepared next time? Doesn't have to be perfect, just document what you did and what you'd do differently.
+
+Logan: Yeah, I'll write up the rollback runbook. I'll try to have a draft by end of next week. I want to include the database rollback steps too since those were the trickiest part.
+
+Avery: That's great. Take your time to make it thorough. How are you feeling about the project overall? You've been on the notifications backend for about a month now.
+
+Logan: I like the technical work. The priority queue stuff Quinn and I are designing is interesting. But I feel like I'm not getting enough visibility for the work I'm doing. Quinn presented the system design at the architecture review last week and it felt like my contributions weren't really acknowledged.
+
+Avery: I appreciate you telling me that. You're right that your work on the queue implementation has been significant. Let me talk to Quinn about making sure contributions are properly attributed in presentations. And going forward, I'd encourage you to present your own work at these reviews — would you be comfortable presenting the implementation details at the next architecture review?
+
+Logan: I'd like that, actually. I haven't done many presentations though, so I'm a bit nervous about it.
+
+Avery: We can work on that. How about you put together a short practice presentation — maybe ten minutes — and run it by me first? We can do a dry run before the real thing. The next architecture review is in two weeks.
+
+Logan: That sounds good. I'll prepare a practice presentation on the priority queue implementation.
+
+Avery: Perfect. Now let's talk about your growth goals. Last quarter you mentioned wanting to get better at system design. How do you feel that's going?
+
+Logan: I think I'm improving. Working with Quinn has been helpful for learning the design process. But I still feel shaky when it comes to estimating capacity and doing back-of-envelope calculations. Like when we were sizing the Redis cluster, I wasn't confident in my numbers.
+
+Avery: That's a common growth area. There's a great internal course on capacity planning that engineering put together. I'll send you the link. Also, I think you should start writing design docs for smaller features on your own, rather than always pairing with Quinn. It'll force you to practice the estimation piece.
+
+Logan: That makes sense. I could take the notification analytics feature that's coming up and try writing the design doc myself.
+
+Avery: That's exactly the right scope for practice. Draft the design doc and I'll review it with you before you share it wider. Now, anything else on your mind? How's work-life balance been?
+
+Logan: It's been okay mostly. The on-call rotation last week was rough though. I got paged three times between midnight and six AM, all for the same flaky alert. It really messed up my sleep.
+
+Avery: That's not acceptable. Which alert was it?
+
+Logan: The disk usage alert on the logging cluster. It spikes briefly during the nightly log rotation but then drops back down. It's been a known issue but nobody has fixed the threshold.
+
+Avery: I'll escalate the noisy alert issue to the platform team and make sure they adjust the threshold this week. You shouldn't be losing sleep over false alarms. In the meantime, if you have another rough on-call night, take a late start the next day — that's team policy and I want you to actually use it.
+
+Logan: Thanks Avery, I appreciate that. One more thing — I've been thinking about whether I should attend the distributed systems conference in May. A few talks look really relevant to what we're building.
+
+Avery: I think that's a great idea. Put together a short justification — which talks are relevant and how they connect to your current work — and I'll approve the budget. We have learning stipend for exactly this kind of thing.
+
+Logan: Awesome, I'll write up the conference justification.
+
+Avery: Great. So to summarize what we've talked about — rollback runbook by end of next week, practice presentation for architecture review, design doc for notification analytics, and conference justification. Sound right?
+
+Logan: Yep, that covers it.
+
+Avery: And on my end, I'll follow up on the attribution issue with Quinn and escalate the noisy alert. Let's check in again next Monday. Great chat, Logan.
+
+Logan: Thanks Avery. This was really helpful.

@@ -1,0 +1,46 @@
+Sprint Planning — March 18, 2026
+Participants: Sarah, Mike, Zain, Priya, Jordan
+
+Sarah: Okay team, welcome to sprint twenty-three planning. We have two weeks starting today. Let me pull up the backlog. We've got about forty story points of capacity based on last sprint's velocity. Let's prioritize and assign.
+
+Sarah: First up, the API v2 migration. This has been our top priority from the product team. There are four main pieces — the schema changes, the endpoint migration, the client SDK update, and the documentation. Mike, you already started on the schema side. What's the remaining effort?
+
+Mike: The core schema changes are done, but I still need to handle the backward compatibility layer so v1 clients don't break. I'd estimate that's about eight story points. I can have the compatibility layer done by end of week one, March 25th.
+
+Sarah: That works. Zain, the endpoint migration — where are we?
+
+Zain: I finished the auth endpoints last sprint. This sprint I need to migrate the remaining CRUD endpoints — users, projects, and settings. That's probably thirteen story points total. I can have users and projects done by Wednesday March 25th, and settings by the following Monday, March 30th.
+
+Sarah: Sounds good. Make sure you coordinate with Mike on the schema changes so you're not stepping on each other.
+
+Zain: Yeah, Mike and I already synced on that. We're good.
+
+Sarah: Priya, the documentation and SDK?
+
+Priya: The SDK update depends on the endpoints being finalized, so I can't start that until Zain's done with the migration. But I can work on the API documentation in parallel. I'll write the docs for the endpoints as Zain finishes them. For the SDK, I'll need the full week two to update and test it. I'd say five points for docs and eight for SDK.
+
+Sarah: That puts us at thirty-four points so far. We have room for one more item. Jordan, what about the monitoring improvements you pitched?
+
+Jordan: Right, so we've been flying blind on API latency in production. I want to set up Prometheus metrics collection and build a Grafana dashboard for the key endpoints. I think I can do the basic setup in five points. I'll have Prometheus instrumented by March 25th and the Grafana dashboards ready by March 28th.
+
+Sarah: That takes us to thirty-nine points, right under capacity. Good.
+
+Mike: One thing — for the backward compatibility layer, I'm going to need to add integration tests that run both v1 and v2 clients against the same endpoints. Should I include that in my estimate or is that separate?
+
+Sarah: Include it in yours. Testing is part of the story. Don't merge anything without tests, that's our rule.
+
+Mike: Got it. I'll have the integration test suite as part of the compatibility PR, all by March 25th.
+
+Priya: Quick question — should I update the public-facing changelog as well? Last time we shipped without updating it and got confused support tickets.
+
+Sarah: Yes, great call. Priya, add the changelog update to your docs task. Get the changelog published the same day we ship the SDK, so by end of sprint, March 31st.
+
+Jordan: I also want to flag a risk. The Grafana instance we have is running an old version. I might need to upgrade it first, which could eat into my time. If that happens, I'll descope the dashboard customization and just ship the default views.
+
+Sarah: Fair enough. Let's plan for the happy path but that's a reasonable fallback. Anything else before we lock this in?
+
+Zain: One more thing. The QA team asked if we can set up a dedicated testing environment for the v2 API. Right now they're testing against staging which keeps getting overwritten. Can Jordan spin up a separate test environment?
+
+Jordan: I can do that, but it's not in my sprint scope. I'll create the environment by end of day Thursday March 20th as a quick task, but the monitoring work is still my main focus.
+
+Sarah: Works for me. Let's call that a spike, not a full story. Alright, sprint twenty-three is locked. Mike on backward compatibility by March 25th, Zain on endpoint migration by March 30th, Priya on docs ongoing and SDK by end of sprint, Jordan on monitoring plus the test environment setup. Let's execute.

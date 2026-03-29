@@ -1,0 +1,52 @@
+Investor Update Q1 2026 — March 22, 2026
+Participants: Zain (CEO), Priya (CTO), David Chen (Lead Investor, Meridian Ventures), Lisa Park (Partner, Northstar Capital)
+
+Zain: David, Lisa, thanks for joining. We're excited to share where things stand heading into the end of Q1. Let me start with the key metrics and then Priya will cover the product and engineering update.
+
+Zain: Revenue first. We closed Q1 at four hundred twenty thousand in ARR, which is up thirty-eight percent from last quarter. We added nineteen new customers this quarter, mostly mid-market companies in the fifty to two hundred employee range. Our net revenue retention is one hundred twelve percent, which means existing customers are expanding faster than we're losing anyone. Churn is down to two point one percent monthly, from three point four last quarter.
+
+David: That's solid growth. What's driving the expansion revenue? Are customers upgrading to higher tiers?
+
+Zain: Mostly seat expansion. Teams start with one department and then other teams see the value and get added. We've also seen good uptake on the analytics add-on we launched in February. About thirty percent of new customers are opting in at signup.
+
+Lisa: What does the pipeline look like for Q2?
+
+Zain: We have about two hundred thousand in qualified pipeline right now. We're expecting to close sixty to seventy percent of that based on historical conversion rates. We're also launching a partnership channel with two consulting firms that should bring in warm leads. I'll send both of you the detailed pipeline report by end of week, March 27th.
+
+David: That would be great. What about the enterprise segment? Last time we talked, you were exploring moving upmarket.
+
+Zain: We've had three enterprise conversations, companies with over a thousand employees. The product isn't quite ready for enterprise yet — we need SSO, audit logging, and a few compliance features. That's actually a good segue to Priya.
+
+Priya: Thanks Zain. On the product side, our biggest push this quarter was the real-time collaboration feature, which shipped in early March. Early feedback has been very positive — it's actually one of the reasons expansion revenue is up because teams find more value when they can work together in the product.
+
+Priya: For Q2, we have three major workstreams. First, enterprise readiness — SSO via SAML, audit logs, and role-based access control. I expect we'll have SSO and audit logs done by end of April, and RBAC by mid-May. Second, we're investing in our AI features. We're building a meeting intelligence module that does transcript analysis, action item extraction, and semantic search across meetings. That's our differentiator and we want it production-ready by end of May. Third, performance and scalability. We need to make sure the platform handles the load as we grow.
+
+David: The AI angle is interesting. Are you using external APIs or building in-house?
+
+Priya: Everything runs locally — no dependency on OpenAI or similar services. We use open-source models for embeddings and local LLM inference. This keeps our costs near zero for AI features and avoids data privacy concerns, which is a big selling point for enterprise customers.
+
+Lisa: On the team side, what does headcount look like?
+
+Zain: We're at twelve people now — six engineering, two product, two sales, one marketing, and one ops. We're planning to hire three more engineers in Q2, specifically a senior backend engineer, a DevOps specialist, and a machine learning engineer for the AI features. I'd appreciate any introductions you can make to strong candidates. Lisa, I know you mentioned you had connections in the ML space.
+
+Lisa: Yes, I have two people in mind. I'll make the introductions by next week, before March 29th.
+
+Zain: That would be fantastic, thank you.
+
+David: What's your burn rate and runway looking like?
+
+Zain: We're burning about ninety-five thousand per month. With the new hires, that'll go up to about one hundred twenty thousand. We have enough runway for fourteen months at the current burn, or about eleven months with the planned hires. We're not planning to raise again until Q4 at the earliest, and ideally we want to be closer to break-even by then.
+
+David: Makes sense. Can you send us the updated financial model with the hiring plan factored in? I'd like to share it with our partnership team.
+
+Zain: Absolutely. I'll have the updated financial model and hiring plan sent over by March 28th.
+
+Lisa: One last thing — we're hosting our annual portfolio summit in May. Would you be interested in presenting? It's a great opportunity to get in front of other investors and potential enterprise customers.
+
+Zain: We'd love that. Priya, can you put together a product demo and deck for that?
+
+Priya: Sure. I'll prepare a demo showcasing the AI features and have a draft deck ready for your review by April 15th.
+
+Zain: Great. Thanks both for your time and continued support. I'll follow up with the pipeline report, financial model, and hiring plan this week.
+
+David: Looking forward to it. Great progress, team.

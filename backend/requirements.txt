@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pgvector
+sentence-transformers
+pydantic
+pydantic-settings
+python-multipart
+httpx
+alembic
+pytest

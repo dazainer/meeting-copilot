@@ -1,0 +1,48 @@
+1-on-1: Performance and Growth — March 25, 2026
+Participants: Sarah (Engineering Manager), Zain (Software Engineer)
+
+Sarah: Hey Zain, thanks for making time for our monthly one-on-one. I wanted to cover three things today — a quick look back at this past month, discuss your growth areas, and talk about where you want to be heading career-wise. Sound good?
+
+Zain: Sounds good to me.
+
+Sarah: So let's start with what's gone well. The auth middleware refactor you shipped was excellent. The code was clean, well-tested, and you documented the migration path really clearly. I got positive feedback from Mike and Priya about how easy it was to integrate with their work. You also stepped up during the production incident last Tuesday — you diagnosed the connection pool issue in under twenty minutes which saved us a lot of pain.
+
+Zain: Thanks, that means a lot. The incident was stressful but I felt like the runbook we built last quarter helped a lot. I just followed the steps and the root cause was pretty clear once I looked at the connection metrics.
+
+Sarah: Exactly, and that's a sign of good engineering maturity. Now let me give you some constructive feedback too. One thing I've noticed is that you tend to work in isolation a bit too much. On the OAuth integration, you spent three days stuck on the callback flow before asking Jordan for help. When you did ask, he pointed you to the solution in about fifteen minutes. I'd like to see you reach out sooner when you're blocked. There's no penalty for asking — it actually speeds up the whole team.
+
+Zain: That's fair. I think I get into a mindset where I feel like I should be able to figure it out myself. I'll work on recognizing when I'm spinning my wheels.
+
+Sarah: A good rule of thumb is if you've been stuck for more than an hour with no new ideas, reach out. The other growth area is technical communication. Your code is great but your PR descriptions and design docs could use more context. When Priya reviewed your settings migration PR, she had to read through all the code to understand the approach because the PR description was just a one-liner. Can you commit to writing more detailed PR descriptions going forward? Maybe include the problem, approach, and testing strategy.
+
+Zain: Yeah, I can definitely do that. Would it help if I looked at some examples of good PR descriptions from the team?
+
+Sarah: Great idea. I'll send you links to three PRs from Mike and Jordan that I think are good examples. Use those as a template. I'll send those by end of day today.
+
+Zain: Cool, I'll review them this week and start applying that format to my next PR.
+
+Sarah: Now let's talk about career growth. Last time we talked, you mentioned being interested in a senior engineer track. Where are you at with that thinking?
+
+Zain: I'm still very interested. I feel like I'm solid on the individual contributor side — writing code, debugging, shipping features. But I know senior engineers need to have more impact beyond just their own tasks. Things like mentoring, system design, driving technical decisions.
+
+Sarah: That's exactly right. I think you're closer than you might think. Here's what I'd suggest for the next quarter. First, I want you to lead the technical design for the meeting intelligence module. You'd own the architecture doc, present it to the team, and coordinate the implementation. This gives you practice with system design and cross-team communication.
+
+Zain: I'd love that. I've already been thinking about the RAG architecture and how we'd structure the pipeline.
+
+Sarah: Perfect. Write up the initial architecture proposal and share it with the team by April 4th. We'll do a design review the following week. Second, I'd like you to mentor Jordan on the backend patterns. He's newer to the team and could use guidance on our codebase conventions and testing practices. Just pair with him for an hour a week.
+
+Zain: I can do that. We've already been talking informally about some of this stuff. I'll set up a recurring weekly session with him.
+
+Sarah: Third, I want you to give a tech talk at our next engineering all-hands on April 10th. Pick a topic you're passionate about — maybe the RAG pipeline architecture or the vector search approach. Presenting to the broader team is great practice for senior-level influence.
+
+Zain: That's a bit outside my comfort zone but I think that's the point. I'll prepare a talk on the vector search implementation and how pgvector compares to dedicated vector databases. I'll have the slides drafted by April 7th so you can give me feedback before the all-hands.
+
+Sarah: That's exactly the right attitude. I'll give you detailed feedback on the draft. Last thing — have you thought about any training or conferences you want to attend?
+
+Zain: Actually yes. There's a distributed systems workshop happening in Toronto in May. It's a two-day hands-on thing. I think it would help with the system design skills we talked about.
+
+Sarah: Send me the details and I'll get it approved. We have budget for professional development. Just forward me the link and cost by end of this week, March 28th, and I'll handle the rest.
+
+Zain: Will do. Thanks Sarah, this was really helpful.
+
+Sarah: Great chat, Zain. To recap your action items — write detailed PR descriptions starting now, share the architecture proposal by April 4th, set up weekly pairing sessions with Jordan, prepare your tech talk slides by April 7th, and send me the workshop details by Friday. I'll send you the example PRs today. Let's check in on all of this at our next one-on-one.

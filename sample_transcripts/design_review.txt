@@ -1,0 +1,54 @@
+Design Review: Notification System — March 20, 2026
+Participants: Priya, Zain, Sarah, Elena, Mike
+
+Priya: Thanks everyone for making time. I want to walk through the proposed notification system design and get your feedback before we start building. I'll share my screen with the architecture diagram.
+
+Priya: So the core idea is a multi-channel notification system. Users can receive notifications via in-app alerts, email, and eventually Slack. The system needs to handle both real-time events like mentions and assignment changes, and batched digests like daily summaries and weekly reports.
+
+Elena: Before we get into the architecture, can we talk about the user experience? I've been looking at how other tools handle this and the number one complaint is notification fatigue. We need granular controls so users can choose what they get and how they get it.
+
+Sarah: Agreed. That should be a hard requirement, not a nice-to-have. Priya, is that in the spec?
+
+Priya: It's mentioned but not fully fleshed out. Elena, can you put together the preference UI mockups? I think we need a settings page where users can toggle each notification type per channel.
+
+Elena: I can have mockups ready by Monday March 24th. I'll cover the settings page, the notification center dropdown, and the toast component for real-time alerts.
+
+Priya: Perfect. Okay, so architecturally, I'm proposing an event-driven approach. We'd have a notification service that listens to events from our main application through a message queue. I'm thinking RabbitMQ since we already use it for the job processing pipeline.
+
+Mike: Why not just use PostgreSQL LISTEN/NOTIFY? We're already on Postgres and it would avoid adding another dependency to the queue.
+
+Priya: I considered that, but Postgres LISTEN/NOTIFY doesn't give us persistence or retry logic out of the box. With RabbitMQ we get dead letter queues, message acknowledgment, and we can replay failed notifications. For something user-facing like notifications, I think reliability matters more than simplicity.
+
+Mike: Fair point. What about the email side? Are we self-hosting or using a service?
+
+Zain: We already have SendGrid in our stack for transactional emails. I'd say we extend that. The free tier gives us a hundred emails per day which is plenty for now.
+
+Priya: That's what I was thinking. SendGrid for email, WebSockets for real-time in-app, and a future Slack integration via their API.
+
+Sarah: What about the template system? I don't want engineers editing HTML every time product wants to change notification copy.
+
+Priya: Good point. I'm proposing we use a template engine, probably Jinja2 since we're already in Python. Templates would be stored in the database so product can update them without a deploy. Each notification type has a template per channel.
+
+Elena: From a design perspective, I want to make sure the in-app notifications feel lightweight. Can we do a small counter badge on the bell icon and a dropdown panel rather than a full page? Users should be able to mark all as read with one click.
+
+Zain: That's straightforward on the frontend. I can build the notification center component. I'll need the WebSocket endpoint from the backend though. Priya, can you spec out the WebSocket message format?
+
+Priya: I'll include that in the updated design doc. I'll have the full spec with the WebSocket protocol, event types, and payload schemas done by Wednesday March 26th.
+
+Sarah: Let's talk about the batched digest emails. How are we handling those?
+
+Priya: A scheduled job that runs nightly. It aggregates all unread notifications for each user, renders the email template, and sends via SendGrid. Users can opt out of digests in their preferences.
+
+Mike: I can set up the scheduled job infrastructure. We need a proper task scheduler anyway. I'll implement a cron-based job runner using APScheduler and have it ready for Priya to plug the digest logic into. I can have the scheduler framework done by March 26th.
+
+Sarah: This is shaping up well. Let me summarize what I'm hearing for next steps. Elena does the UI mockups by March 24th. Priya updates the design doc with WebSocket specs by March 26th. Mike builds the scheduler framework by March 26th. Zain builds the frontend notification center component. Zain, when can you have that done?
+
+Zain: If I get Elena's mockups by Monday, I can have the notification center built by Friday March 28th.
+
+Sarah: Great. I'll set up a follow-up review for March 28th to check progress and make final decisions on the RabbitMQ vs Postgres question. I want Mike and Priya to do a quick proof of concept for both approaches and present the tradeoffs at that meeting. Can you two have that ready?
+
+Mike: A quick PoC comparing the two? Yeah, we can do that by the 28th.
+
+Priya: Works for me.
+
+Sarah: Alright, let's move forward. Good discussion everyone.

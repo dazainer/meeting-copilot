@@ -1,0 +1,59 @@
+{
+  "transcript_file": "transcript_01.txt",
+  "expected_action_items": [
+    {
+      "assignee": "Alex",
+      "task": "Refactor webhook processing layer for Stripe v2 to v3 migration",
+      "deadline": "Wednesday",
+      "priority": "high"
+    },
+    {
+      "assignee": "Alex",
+      "task": "Swap the payment API client from Stripe v2 to v3",
+      "deadline": "Friday",
+      "priority": "high"
+    },
+    {
+      "assignee": "Sam",
+      "task": "Add missing database indexes on the orders table and run benchmarks",
+      "deadline": "Tuesday",
+      "priority": "high"
+    },
+    {
+      "assignee": "Sam",
+      "task": "Investigate memory leak in the background job processor and write up findings",
+      "deadline": "Friday",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Riley",
+      "task": "Build the activity feed React component for the customer dashboard",
+      "deadline": "Thursday",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Riley",
+      "task": "Update the component library with the new card layout pattern",
+      "deadline": "end of sprint",
+      "priority": "low"
+    },
+    {
+      "assignee": "Casey",
+      "task": "Build daily and weekly analytics aggregation endpoints",
+      "deadline": "Wednesday",
+      "priority": "high"
+    },
+    {
+      "assignee": "Casey",
+      "task": "Write API documentation for the analytics endpoints",
+      "deadline": "Thursday",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Casey",
+      "task": "Fix CI pipeline flakiness and set up parallel test execution",
+      "deadline": "Thursday",
+      "priority": "medium"
+    }
+  ]
+}

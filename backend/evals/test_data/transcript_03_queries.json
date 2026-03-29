@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What happened with the deployment and rollback process?",
+    "relevant_chunk_indices": [0, 1]
+  },
+  {
+    "query": "How is Logan preparing for the architecture review presentation?",
+    "relevant_chunk_indices": [4, 5]
+  },
+  {
+    "query": "What does Logan want to improve about system design and capacity planning?",
+    "relevant_chunk_indices": [5, 6, 7]
+  },
+  {
+    "query": "What is the noisy on-call alert issue about?",
+    "relevant_chunk_indices": [8, 9]
+  },
+  {
+    "query": "What conference does Logan want to attend?",
+    "relevant_chunk_indices": [10, 11]
+  }
+]

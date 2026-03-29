@@ -1,0 +1,29 @@
+{
+  "transcript_file": "transcript_03.txt",
+  "expected_action_items": [
+    {
+      "assignee": "Logan",
+      "task": "Write a rollback runbook documenting the deployment rollback process",
+      "deadline": "end of next week",
+      "priority": "high"
+    },
+    {
+      "assignee": "Logan",
+      "task": "Prepare a practice presentation on the priority queue implementation for architecture review",
+      "deadline": "two weeks",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Logan",
+      "task": "Write the design doc for the notification analytics feature",
+      "deadline": "none",
+      "priority": "medium"
+    },
+    {
+      "assignee": "Logan",
+      "task": "Write up conference justification for the distributed systems conference in May",
+      "deadline": "none",
+      "priority": "low"
+    }
+  ]
+}

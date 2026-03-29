@@ -1,0 +1,34 @@
+Daily Standup — March 15, 2026
+Participants: Sarah, Mike, Zain, Priya, Jordan
+
+Sarah: Alright everyone, let's keep this tight. Same format — what you did yesterday, what you're doing today, any blockers. Mike, kick us off.
+
+Mike: Yesterday I finished the database migration scripts for the user preferences table. Took a bit longer than expected because there were some edge cases with nullable columns. Today I'm going to start on the caching layer for the search API. We talked about using Redis for that. No blockers right now, but I'll need someone to review the migration PR before I can merge it into main.
+
+Sarah: I can review that after standup. Zain, you're up.
+
+Zain: So yesterday I was working on the authentication middleware refactor. Got the JWT validation logic cleaned up and wrote unit tests for the token refresh flow. Today I'm continuing with the OAuth integration for Google SSO. The main thing left is handling the callback flow and storing the provider tokens. One blocker — I need access to the Google Cloud console to set up the OAuth credentials. Jordan, can you get me added to the project by end of day?
+
+Jordan: Yeah, I'll send you the invite right after this meeting. Should take five minutes.
+
+Zain: Perfect, thanks.
+
+Sarah: Priya, what's your update?
+
+Priya: Yesterday I finished the first draft of the notification system design doc. I shared it in the engineering channel but haven't gotten feedback yet. I'd appreciate it if everyone could review it by Wednesday so I can finalize the spec. Today I'm going to start on the email template system. I need to set up the SendGrid integration and build out the template rendering pipeline. No hard blockers, but the design doc feedback is important because it'll affect the implementation approach.
+
+Sarah: I saw the doc come through. I'll review it today and leave comments. Everyone else, please try to get your feedback in by Wednesday like Priya asked.
+
+Jordan: Yesterday I was working on the CI/CD pipeline improvements. Got the parallel test execution working, which cut our build times from twelve minutes down to about four. Pretty happy with that. Today I'm focused on setting up the staging environment auto-deploy. The goal is that every merge to the develop branch triggers an automatic deployment to staging. I also need to update the infrastructure documentation to reflect the new pipeline architecture. I'll have the docs updated by Thursday.
+
+Sarah: Nice work on the build times, that's a big improvement. My update — yesterday I was in meetings most of the day, but I did manage to review two PRs and triage the incoming bug reports. There are three P1 bugs that came in from QA overnight. Zain, one of them is related to the auth flow — a session timeout issue. Can you take a look at that today and give me an estimate on the fix?
+
+Zain: Sure, I'll look at it right after standup and ping you with an estimate by noon.
+
+Sarah: Great. Today I'm going to work on the sprint metrics dashboard and prep for tomorrow's sprint review. I also want to schedule a quick thirty-minute session with Mike and Priya to align on how the caching layer interacts with the notification system. Can we do that at two PM?
+
+Mike: Works for me.
+
+Priya: Two PM is good.
+
+Sarah: Done. Any other blockers or things people need help with? No? Alright, let's have a productive day. Don't forget — Priya's design doc review by Wednesday, and Jordan will get Zain set up on Google Cloud today. Talk soon.

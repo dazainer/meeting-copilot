@@ -1,0 +1,49 @@
+Design Review — Mobile App Notifications Feature
+Date: March 22, 2026
+Participants: Morgan, Taylor, Jamie, Drew, Quinn
+
+Morgan: Thanks for joining everyone. Today we're reviewing the design for the push notification system in the mobile app. Taylor, want to walk us through the current proposal?
+
+Taylor: Sure. So the core idea is a three-tier notification system. Tier one is critical alerts — things like payment failures, security events, account lockouts. These always push through, even in do-not-disturb mode. Tier two is engagement notifications — new messages, friend requests, content recommendations. These respect the user's quiet hours. Tier three is marketing — promotions, feature announcements. These are opt-in only.
+
+Drew: I like the tiering approach. But I'm worried about the quiet hours implementation. How do we handle timezone edge cases? If a user travels from New York to London, their quiet hours config might not make sense anymore.
+
+Taylor: Good point. I think we should detect timezone changes on the device and prompt the user to update their preferences. We'd show a one-time dialog when we detect a significant timezone shift.
+
+Morgan: That dialog needs careful UX design. Jamie, can you put together mockups for the timezone change flow? We need to make sure it's not annoying for frequent travelers.
+
+Jamie: I'll design the timezone dialog mockups. I'm thinking a subtle banner rather than a modal, something dismissible. I can have options ready for review by Monday.
+
+Quinn: On the backend side, I have concerns about notification delivery reliability. We're currently using a simple queue, but with three tiers and quiet hours logic, we need something more robust. I'd recommend we evaluate switching to a priority queue system, maybe using Redis sorted sets.
+
+Morgan: Quinn, can you write up a technical comparison of our current queue versus a Redis-based priority queue? Include estimated migration effort and latency implications.
+
+Quinn: I'll put together the technical RFC by Wednesday.
+
+Drew: What about notification grouping? If a user gets fifteen messages while their phone is locked, we shouldn't show fifteen separate notifications. We should bundle them.
+
+Taylor: Agreed. The grouping logic would be per-conversation for messages, and then a daily digest for tier three marketing notifications. For tier two, we'd group by category with a configurable threshold.
+
+Morgan: Taylor, can you update the design spec to include the grouping rules? Add the specific thresholds and make sure QA can test against them.
+
+Taylor: I'll update the spec with grouping rules and testable thresholds by Thursday.
+
+Jamie: I also want to bring up accessibility. Our current notifications don't work great with screen readers. The notification content gets read but the action buttons aren't properly labeled.
+
+Morgan: That's important. Jamie, add the accessibility fixes to your scope for the notification redesign. We should audit all notification types for screen reader compatibility.
+
+Drew: One more concern — analytics. We need to track notification open rates, dismiss rates, and opt-out rates per tier. Without this data we won't know if the tiering is actually improving user experience.
+
+Morgan: Absolutely. Quinn, add notification analytics events to the backend scope. We need open, dismiss, and opt-out tracking at minimum.
+
+Quinn: I'll include the analytics event schema in my RFC.
+
+Morgan: Okay let's also think about A/B testing. We should be able to gradually roll out the new notification system. Drew, can you set up the feature flag infrastructure for the notification tiers?
+
+Drew: I'll set up feature flags for each notification tier. We can use our existing LaunchDarkly setup. I should have the flags configured by Tuesday.
+
+Morgan: Great. I think we have a solid plan. Let's check in again on Thursday to review Jamie's mockups and Quinn's RFC. Anything else?
+
+Taylor: Just a reminder that the app store submission deadline is April 5th, so we need to finalize the notification UX by end of next week at the latest.
+
+Morgan: Good call. Let's keep that deadline front of mind. Thanks everyone.
